@@ -196,3 +196,6 @@ While developing this project, I practiced:
 
 ---
 
+<img width="1913" height="1079" alt="Screenshot 2026-06-29 174146" src="https://github.com/user-attachments/assets/0eb1437c-0bde-42bd-85ee-65379d98dd1f" />
+<img width="1527" height="1079" alt="Screenshot 2026-06-29 174223" src="https://github.com/user-attachments/assets/386c8add-3b9e-4212-9e6d-ca04db9bbc42" />
+<img width="1893" height="1079" alt="Screenshot 2026-06-29 174210" src="https://github.com/user-attachments/assets/52b8c8d8-af6c-4b55-8839-21fd2601b19e" />
